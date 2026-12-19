@@ -1,19 +1,14 @@
 import { Outlet } from 'react-router-dom';
 import Sidebar from './Sidebar';
-import Navbar from './Navbar';
-import Footer from './Footer';
 
+/** Sidebar | page content. Pages render their own <Topbar>. */
 export default function DashboardLayout() {
   return (
-    <div className="layout">
+    <div className="shell">
       <Sidebar />
-      <div className="layout-main">
-        <Navbar />
-        <main className="content">
-          <Outlet />
-        </main>
-        <Footer />
-      </div>
+      <main className="shell-main">
+        <Outlet />
+      </main>
     </div>
   );
 }
