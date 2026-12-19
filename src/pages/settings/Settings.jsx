@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import useAuth from '@/hooks/useAuth';
 import FormField from '@/components/forms/FormField';
 import Input from '@/components/common/Input';
 import Button from '@/components/common/Button';
@@ -7,7 +6,6 @@ import api from '@/services/api';
 import { APP_NAME } from '@/utils/constants';
 
 export default function Settings() {
-  const { user } = useAuth();
   const [form, setForm] = useState({ siteName: APP_NAME, siteDescription: '' });
   const [message, setMessage] = useState('');
   const [saving, setSaving] = useState(false);
@@ -36,7 +34,6 @@ export default function Settings() {
         <FormField label="Site description" htmlFor="siteDescription">
           <textarea id="siteDescription" rows={3} value={form.siteDescription} onChange={(e) => setForm({ ...form, siteDescription: e.target.value })} />
         </FormField>
-        <p className="muted" style={{ marginBottom: '1rem' }}>Signed in as {user?.email}</p>
         {message && <p style={{ marginBottom: '1rem' }}>{message}</p>}
         <Button type="submit" loading={saving}>Save settings</Button>
       </form>

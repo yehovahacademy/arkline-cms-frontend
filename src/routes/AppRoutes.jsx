@@ -1,41 +1,34 @@
-import { Route, Routes } from 'react-router-dom';
-import ProtectedRoute from './ProtectedRoute';
+import { Navigate, Route, Routes } from 'react-router-dom';
 import DashboardLayout from '@/components/layout/DashboardLayout';
-import Login from '@/pages/auth/Login';
-import Dashboard from '@/pages/dashboard/Dashboard';
-import Publications from '@/pages/publications/Publications';
-import CreatePublication from '@/pages/publications/CreatePublication';
-import EditPublication from '@/pages/publications/EditPublication';
-import ViewPublication from '@/pages/publications/ViewPublication';
-import Categories from '@/pages/categories/Categories';
-import MediaLibrary from '@/pages/media/MediaLibrary';
-import Users from '@/pages/users/Users';
-import Settings from '@/pages/settings/Settings';
+import Overview from '@/pages/Overview';
 import NotFound from '@/pages/NotFound';
-import { USER_ROLES } from '@/utils/constants';
+import HomeEditor from '@/pages/website/HomeEditor';
+import AboutEditor from '@/pages/website/AboutEditor';
+import ContactEditor from '@/pages/website/ContactEditor';
+import ArticlesEditor from '@/pages/website/ArticlesEditor';
+import HeaderEditor from '@/pages/website/HeaderEditor';
+import FooterEditor from '@/pages/website/FooterEditor';
 
 export default function AppRoutes() {
   return (
     <Routes>
-      <Route path="/login" element={<Login />} />
+      {/* Login is disabled for now. To re-enable, add back the /login route (pages/auth/Login)
+          and wrap the layout route in <ProtectedRoute />. */}
+      <Route path="/login" element={<Navigate to="/" replace />} />
 
-      <Route element={<ProtectedRoute />}>
-        <Route element={<DashboardLayout />}>
-          <Route index element={<Dashboard />} />
-          <Route path="publications" element={<Publications />} />
-          <Route path="publications/new" element={<CreatePublication />} />
-          <Route path="publications/:id" element={<ViewPublication />} />
-          <Route path="publications/:id/edit" element={<EditPublication />} />
-          <Route path="categories" element={<Categories />} />
-          <Route path="media" element={<MediaLibrary />} />
-          <Route element={<ProtectedRoute roles={[USER_ROLES.ADMIN]} />}>
-            <Route path="users" element={<Users />} />
-          </Route>
-          <Route path="settings" element={<Settings />} />
+      <Route element={<DashboardLayout />}>
+        <Route index element={<Overview />} />
+        <Route path="website">
+          <Route index element={<Navigate to="home" replace />} />
+          <Route path="home" element={<HomeEditor />} />
+          <Route path="about" element={<AboutEditor />} />
+          <Route path="contact" element={<ContactEditor />} />
+          <Route path="articles" element={<ArticlesEditor />} />
+          <Route path="header" element={<HeaderEditor />} />
+          <Route path="footer" element={<FooterEditor />} />
         </Route>
+        <Route path="*" element={<NotFound />} />
       </Route>
-
-      <Route path="*" element={<NotFound />} />
     </Routes>
   );
 }
