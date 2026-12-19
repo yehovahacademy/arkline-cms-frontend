@@ -11,11 +11,11 @@ export default function SiteFooter({ content }) {
         </div>
         <p>{tagline}</p>
       </div>
-      {columns.map((col) => (
-        <div className="site-footer-col" key={col.heading}>
+      {columns.map((col, i) => (
+        <div className="site-footer-col" key={i}>
           <h4>{col.heading}</h4>
-          {col.links.map((l) => (
-            <a key={l.label} href={l.href} onClick={noNav}>{l.label}</a>
+          {col.links.map((l, k) => (
+            <a key={k} href={l.href} onClick={noNav}>{l.label}</a>
           ))}
         </div>
       ))}

@@ -46,7 +46,7 @@ export default function ArticlesEditor() {
         <AddButton
           label="Add article"
           onClick={() => {
-            const id = ed.addArticle({ title: 'New article', category: 'Market Commentary', excerpt: '', image: '', href: '', accent: '#1a4d8f', published: true });
+            const id = ed.addArticle({ title: 'New article', category: 'Market Commentary', excerpt: '', image: '', href: '', accent: '#1b3346', published: true });
             ed.setEditing(id);
           }}
         />

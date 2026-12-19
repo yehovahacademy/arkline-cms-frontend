@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react';
-import { ArrowDown, ArrowUp, Plus, Trash2 } from 'lucide-react';
+import { ArrowDown, ArrowUp, Plus, Trash2, GripVertical } from 'lucide-react';
+import { reorder, side, startDrag } from './dnd';
 import { Tool } from './Block';
 
 const MAX_IMAGE_BYTES = 1.5 * 1024 * 1024;
@@ -89,6 +90,42 @@ function move(list, i, dir) {
   return copy;
 }
 
+/** Drag a row by its handle to reorder a list. */
+function useListDrag(items, onChange) {
+  const [drag, setDrag] = useState(null);
+  const [over, setOver] = useState(null);
+  const end = () => { setDrag(null); setOver(null); };
+  return {
+    row: (i) => ({
+      className: 'f-list-row' + (drag === i ? ' is-dragging' : '') + (over?.i === i && drag !== null ? ' drop-' + over.side : ''),
+      onDragOver: (e) => {
+        if (drag === null) return;
+        e.preventDefault();
+        const s = side(e);
+        if (over?.i !== i || over?.side !== s) setOver({ i, side: s });
+      },
+      onDrop: (e) => {
+        if (drag === null) return;
+        e.preventDefault();
+        onChange(reorder(items, drag, side(e) === 'before' ? i : i + 1));
+        end();
+      },
+    }),
+    handle: (i) => (
+      <span
+        className="f-grip"
+        draggable
+        title="Drag to reorder"
+        aria-hidden="true"
+        onDragStart={(e) => { startDrag(e, e.currentTarget.parentElement); setDrag(i); }}
+        onDragEnd={end}
+      >
+        <GripVertical size={15} strokeWidth={1.8} />
+      </span>
+    ),
+  };
+}
+
 function RowTools({ index, length, onMove, onRemove, kind }) {
   return (
     <div className="row-tools">
@@ -102,12 +139,14 @@ function RowTools({ index, length, onMove, onRemove, kind }) {
 /** A list of texts (paragraphs, steps): edit, add, move, delete. */
 export function StringList({ label, hint, items = [], onChange, kind = 'item', multiline = true }) {
   const update = (i, v) => onChange(items.map((t, k) => (k === i ? v : t)));
+  const dnd = useListDrag(items, onChange);
   return (
     <div className="f-field">
       <Label hint={hint}>{label}</Label>
       <div className="f-list">
         {items.map((text, i) => (
-          <div className="f-list-row" key={i}>
+          <div {...dnd.row(i)} key={i}>
+            {items.length > 1 && dnd.handle(i)}
             {multiline ? (
               <textarea className="f-input" rows={3} value={text} onChange={(e) => update(i, e.target.value)} />
             ) : (
@@ -126,12 +165,14 @@ export function StringList({ label, hint, items = [], onChange, kind = 'item', m
 
 /** A list of small records (stats, links): each row's fields side by side. */
 export function ItemList({ label, hint, items = [], onChange, fields, newItem, kind = 'item' }) {
+  const dnd = useListDrag(items, onChange);
   return (
     <div className="f-field">
       <Label hint={hint}>{label}</Label>
       <div className="f-list">
         {items.map((item, i) => (
-          <div className="f-list-row" key={i}>
+          <div {...dnd.row(i)} key={i}>
+            {items.length > 1 && dnd.handle(i)}
             <div className="f-item-fields" style={{ gridTemplateColumns: fields.map((f) => f.width ?? '1fr').join(' ') }}>
               {fields.map((f) => (
                 <input

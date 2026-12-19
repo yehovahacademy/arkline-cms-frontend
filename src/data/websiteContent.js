@@ -52,7 +52,7 @@ export const defaultWebsiteContent = {
       "category": "Market Commentary",
       "title": "Optionality is Becoming the Most Valuable Asset in Shipping",
       "excerpt": "In today's unpredictable shipping market, flexibility has become more important than ever.",
-      "accent": "#1a4d8f",
+      "accent": "#1b3346",
       "href": "https://www.linkedin.com/pulse/optionality-becoming-most-valuable-asset-shipping-arklineresearch-qmxdf/",
       "published": true,
       "updatedAt": "2026-12-19T00:00:00.000Z"
@@ -64,7 +64,7 @@ export const defaultWebsiteContent = {
       "category": "Market Commentary",
       "title": "Chartering and Trading: The Growing Interdependence in Shipping",
       "excerpt": "Chartering decisions are no longer just operational choices—they directly influence trading outcomes.",
-      "accent": "#2d7a3a",
+      "accent": "#1b3346",
       "href": "https://www.linkedin.com/pulse/why-chartering-decisions-now-carry-trading-consequences-lnh0f/",
       "published": true,
       "updatedAt": "2026-12-19T00:00:00.000Z"
@@ -76,7 +76,7 @@ export const defaultWebsiteContent = {
       "category": "Market Commentary",
       "title": "The Best Operators Are No Longer Efficient, They're Adaptive",
       "excerpt": "Efficiency alone is no longer enough. Market volatility demands a new kind of strength.",
-      "accent": "#5a3d9e",
+      "accent": "#1b3346",
       "href": "https://www.linkedin.com/pulse/best-operators-longer-most-efficient-theyre-adaptive-87z1f/",
       "published": true,
       "updatedAt": "2026-12-19T00:00:00.000Z"
@@ -88,7 +88,7 @@ export const defaultWebsiteContent = {
       "category": "Market Commentary",
       "title": "The Disappearance of 'Normal' in Tanker Markets",
       "excerpt": "Once predictable cycles of supply, demand, and freight rates are now disrupted by geopolitical tensions, changing trade routes, and evolving regulations.",
-      "accent": "#c97d10",
+      "accent": "#1b3346",
       "href": "https://www.linkedin.com/pulse/disappearance-normal-tanker-markets-arklineresearch-zr7nf/",
       "published": true,
       "updatedAt": "2026-12-19T00:00:00.000Z"
@@ -100,7 +100,7 @@ export const defaultWebsiteContent = {
       "category": "Market Commentary",
       "title": "Freight Is Becoming a Function of Confidence, Not Just Demand",
       "excerpt": "Freight rates are no longer driven purely by supply and demand—they are increasingly shaped by market confidence and geopolitical sentiment.",
-      "accent": "#0d7a6e",
+      "accent": "#1b3346",
       "href": "https://www.linkedin.com/pulse/freight-becoming-function-confidence-just-demand-arklineresearch-fxc1f/",
       "published": true,
       "updatedAt": "2026-12-19T00:00:00.000Z"
@@ -112,7 +112,7 @@ export const defaultWebsiteContent = {
       "category": "Market Commentary",
       "title": "From Efficiency to Resilience: The New Priority in Shipping",
       "excerpt": "The shipping industry is shifting from efficiency to resilience. Rising geopolitical risks and supply chain disruptions have shown that efficiency alone isn't enough.",
-      "accent": "#c94030",
+      "accent": "#1b3346",
       "href": "https://www.linkedin.com/pulse/from-efficiency-resilience-new-priority-shipping-arklineresearch-e1pff/?trackingId=7T0EkcTp8vSztrLDy2SSIA%3D%3D",
       "published": true,
       "updatedAt": "2026-12-19T00:00:00.000Z"
@@ -124,7 +124,7 @@ export const defaultWebsiteContent = {
       "category": "Market Commentary",
       "title": "Is the Market Underestimating Structural Tightness?",
       "excerpt": "Limited fleet growth, aging vessels, and regulatory pressures continue to constrain supply, keeping the market tighter than it appears.",
-      "accent": "#0d2d5a",
+      "accent": "#1b3346",
       "href": "https://www.linkedin.com/pulse/market-underestimating-structural-tightness-arklineresearch-hwq9f/?trackingId=V2IJbyVfvibbrLNlCbNUOQ%3D%3D",
       "published": true,
       "updatedAt": "2026-12-19T00:00:00.000Z"
@@ -136,7 +136,7 @@ export const defaultWebsiteContent = {
       "category": "Market Commentary",
       "title": "When Markets Have No Slack Left, Repricing Becomes Immediate",
       "excerpt": "When markets have no slack left, repricing becomes immediate. With minimal buffer in supply, even small disruptions or demand shifts can trigger rapid changes in rates, leaving little time for gradual adjustment.",
-      "accent": "#1a4d8f",
+      "accent": "#1b3346",
       "href": "https://www.linkedin.com/pulse/when-markets-have-slack-left-repricing-becomes-immediate-wlfpf/?trackingId=5im1JHhDMdfrt1ciXhIUpg%3D%3D",
       "published": true,
       "updatedAt": "2026-12-19T00:00:00.000Z"
@@ -148,7 +148,7 @@ export const defaultWebsiteContent = {
       "category": "Market Commentary",
       "title": "Why the Tanker Cycle Might Not Look Like Previous Cycles",
       "excerpt": "The tanker cycle may differ from the past due to structural shifts. Geopolitics, changing trade routes, energy transitions, and regulations are making it less predictable.",
-      "accent": "#2d7a3a",
+      "accent": "#1b3346",
       "href": "https://www.linkedin.com/pulse/why-tanker-cycle-might-look-like-previous-cycles-arklineresearch-cdomf/?trackingId=DC62ElHdk8vT%2FbuM2AktTw%3D%3D",
       "published": true,
       "updatedAt": "2026-12-19T00:00:00.000Z"
@@ -160,7 +160,7 @@ export const defaultWebsiteContent = {
       "category": "Market Commentary",
       "title": "The End of Efficient Shipping: Are We Entering a Frictional Era?",
       "excerpt": "Rising geopolitical tensions, regulatory complexity, and shifting trade routes are increasing costs and operational challenges across the shipping market.",
-      "accent": "#c97d10",
+      "accent": "#1b3346",
       "href": "https://www.linkedin.com/pulse/end-efficient-shipping-we-entering-frictional-era-arklineresearch-w4wzf/?trackingId=ngIunQAdRbALPT90EgaJgg%3D%3D",
       "published": true,
       "updatedAt": "2026-12-19T00:00:00.000Z"
@@ -172,7 +172,7 @@ export const defaultWebsiteContent = {
       "category": "Market Commentary",
       "title": "Slow Steaming Is Quietly Tightening the Global Fleet",
       "excerpt": "Slow steaming is quietly tightening the global fleet by reducing effective vessel capacity, subtly constraining supply and supporting firmer freight rates.",
-      "accent": "#0d7a6e",
+      "accent": "#1b3346",
       "href": "https://www.linkedin.com/pulse/slow-steaming-quietly-tightening-global-fleet-arklineresearch-1wewe/?trackingId=mvmjFFCmXiHEUi%2BB9MIn%2Bg%3D%3D",
       "published": true,
       "updatedAt": "2026-12-19T00:00:00.000Z"
@@ -184,7 +184,7 @@ export const defaultWebsiteContent = {
       "category": "Market Commentary",
       "title": "Demurrage Is No Longer a Cost — It's a Market Signal",
       "excerpt": "Rising delays and port congestion reflect tightening conditions, offering real-time insight into supply constraints and operational stress across the shipping market.",
-      "accent": "#c94030",
+      "accent": "#1b3346",
       "href": "https://www.linkedin.com/pulse/demurrage-longer-cost-its-market-signal-arklineresearch-qgzdf/?trackingId=40OCSB8v0fzEHTAvm8iQnA%3D%3D",
       "published": true,
       "updatedAt": "2026-12-19T00:00:00.000Z"
@@ -196,7 +196,7 @@ export const defaultWebsiteContent = {
       "category": "Market Commentary",
       "title": "Shadow Fleet Economics: The Hidden Layer of Global Shipping",
       "excerpt": "Shadow fleet economics reveals a hidden layer of global shipping where vessels operate outside mainstream regulatory and commercial frameworks. Driven by sanctions, opaque ownership, and alternative trade routes, this parallel market distorts supply visibility and pricing, making the true balance of the tanker market harder to assess.",
-      "accent": "#0d2d5a",
+      "accent": "#1b3346",
       "href": "https://www.linkedin.com/pulse/shadow-fleet-economics-hidden-layer-global-shipping-arklineresearch-iq2jf/",
       "published": true,
       "updatedAt": "2026-12-19T00:00:00.000Z"
@@ -312,7 +312,7 @@ export const defaultWebsiteContent = {
 };
 
 /** Bumped when the default content changes in a way saved drafts must pick up. */
-export const CONTENT_VERSION = 2;
+export const CONTENT_VERSION = 3;
 
 /** Blank custom section that can be created on any page. */
 export const newTextSection = () => ({
