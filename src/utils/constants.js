@@ -27,4 +27,11 @@ export const ROUTES = {
   MEDIA: '/media',
   USERS: '/users',
   SETTINGS: '/settings',
+  WEBSITE: '/website',
+  WEBSITE_HEADER: '/website/header',
+  WEBSITE_HOME: '/website/home',
+  WEBSITE_ABOUT: '/website/about',
+  WEBSITE_CONTACT: '/website/contact',
+  WEBSITE_FOOTER: '/website/footer',
+  WEBSITE_ARTICLES: '/website/articles',
 };
