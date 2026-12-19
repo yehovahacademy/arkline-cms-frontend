@@ -4,7 +4,7 @@ import { noNav } from './SitePreview';
 export default function ArticleCard({ article }) {
   const { image, alt, category, title, excerpt, accent, href } = article;
   return (
-    <article className="site-card" style={{ '--accent': accent || '#1a4d8f' }}>
+    <article className="site-card" style={{ '--accent': accent || '#1b3346' }}>
       <div className="site-card-accent" />
       <div className="site-card-image">
         {image ? <img src={image} alt={alt || title} loading="lazy" /> : <div className="site-card-noimg">No image</div>}

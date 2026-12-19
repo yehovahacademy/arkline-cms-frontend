@@ -1,22 +1,23 @@
 /* Panel colours (same scale as the Allvest CMS), light by default, dark with [data-theme='dark']. */
 :root {
   color-scheme: light;
-  --cms-canvas: #f3f5f8;
-  --cms-card: #ffffff;
-  --cms-fill: #eff1f5;
-  --cms-line: #e2e5ea;
-  --cms-ink: #121417;
-  --cms-muted: #5f6670;
-  --cms-soft: #959ba4;
-  --brand: #1f3a68;
-  --brand-hover: #2b4c84;
-  --on-brand: #ffffff;
-  --brand-tint: #eef2f9;
-  --brand-ring: rgba(31, 58, 104, 0.22);
-  --warn: #c27a00;
-  --warn-tint: #fff5e0;
-  --danger: #c2413a;
-  --cms-shadow: 0 1px 2px rgba(18, 20, 23, 0.04), 0 8px 24px rgba(18, 20, 23, 0.04);
+  /* Arkline logo palette: navy #1b3346, cream #f1ebdf, slate #79858a */
+  --cms-canvas: #f3eee4;
+  --cms-card: #fffdf9;
+  --cms-fill: #f1ebdf;
+  --cms-line: #e4dccd;
+  --cms-ink: #14232f;
+  --cms-muted: #56646c;
+  --cms-soft: #8b9599;
+  --brand: #1b3346;
+  --brand-hover: #27465e;
+  --on-brand: #f6f1e7;
+  --brand-tint: #e7e6df;
+  --brand-ring: rgba(27, 51, 70, 0.22);
+  --warn: #b5791a;
+  --warn-tint: #f8ecd4;
+  --danger: #b5443b;
+  --cms-shadow: 0 1px 2px rgba(27, 51, 70, 0.05), 0 8px 24px rgba(27, 51, 70, 0.06);
   --radius-card: 20px;
   --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-head: 'Sora', 'Inter', system-ui, sans-serif;
@@ -24,20 +25,20 @@
 
 [data-theme='dark'] {
   color-scheme: dark;
-  --cms-canvas: #0f1113;
-  --cms-card: #181b1f;
-  --cms-fill: #22262b;
-  --cms-line: #2c3137;
-  --cms-ink: #eef0f2;
-  --cms-muted: #a2a9b2;
-  --cms-soft: #6f7680;
-  --brand: #8fb0e8;
-  --brand-hover: #a7c2f0;
-  --on-brand: #0f1113;
-  --brand-tint: #1b2433;
-  --brand-ring: rgba(143, 176, 232, 0.25);
-  --warn: #f2b444;
-  --warn-tint: #332710;
-  --danger: #ff8a80;
+  --cms-canvas: #0c161e;
+  --cms-card: #13212c;
+  --cms-fill: #1a2b38;
+  --cms-line: #243644;
+  --cms-ink: #f1ebdf;
+  --cms-muted: #aab2b4;
+  --cms-soft: #75838a;
+  --brand: #e9dfca;
+  --brand-hover: #f4ecda;
+  --on-brand: #13212c;
+  --brand-tint: #1e303d;
+  --brand-ring: rgba(233, 223, 202, 0.25);
+  --warn: #e8b45a;
+  --warn-tint: #33280f;
+  --danger: #f08a80;
   --cms-shadow: none;
 }

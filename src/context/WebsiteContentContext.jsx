@@ -30,6 +30,9 @@ function withDefaults(saved) {
 
 // Version 1 started with three articles cropped from a screenshot.
 const V1_ACCENTS = ['#2f4b9a', '#3f8f5a', '#5a4b9a'];
+// Version 2 used the live site's colour per article; version 3 uses the logo navy.
+const OLD_ACCENTS = [...V1_ACCENTS, '#1a4d8f', '#2d7a3a', '#5a3d9e', '#c97d10', '#0d7a6e', '#c94030', '#0d2d5a'];
+const LOGO_NAVY = '#1b3346';
 
 /**
  * Brings a saved article list up to the live site's articles (version 2):
@@ -59,8 +62,10 @@ function upgradeArticles(list = []) {
 }
 
 function upgrade(content, version) {
-  if (version >= 2) return content;
-  return { ...content, articles: upgradeArticles(content.articles) };
+  let articles = content.articles;
+  if (version < 2) articles = upgradeArticles(articles);
+  if (version < 3) articles = articles.map((a) => (OLD_ACCENTS.includes(a.accent) ? { ...a, accent: LOGO_NAVY } : a));
+  return articles === content.articles ? content : { ...content, articles };
 }
 
 function load() {
